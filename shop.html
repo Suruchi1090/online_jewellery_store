@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Shop | Willow &amp; Wren Jewellery</title>
+
+    <meta
+        name="description"
+        content="Browse rings, necklaces, earrings and bracelets."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Young+Serif&amp;display=swap"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="">
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a
+            class="brand"
+            href="index.html"
+            aria-label="Willow and Wren Jewellery, home"
+        >
+            <img
+                src="images/logo.svg"
+                alt=""
+                width="40"
+                height="40"
+            >
+            <span>Willow &amp; Wren</span>
+        </a>
+
+        <button
+            class="menu-btn"
+            aria-expanded="false"
+            aria-controls="nav"
+        >
+            Menu
+        </button>
+
+        <nav id="nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="shop.html" aria-current="page">Shop</a>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="wrap">
+            <h1>Shop jewellery</h1>
+
+            <p class="lead">
+                Six pieces from our current range. Pick a type to narrow the list.
+            </p>
+
+            <div
+                class="filters"
+                role="group"
+                aria-label="Filter products by category"
+            >
+                <button
+                    class="chip active"
+                    data-filter="All"
+                    aria-pressed="true"
+                >
+                    All
+                </button>
+
+                <button
+                    class="chip"
+                    data-filter="Rings"
+                    aria-pressed="false"
+                >
+                    Rings
+                </button>
+
+                <button
+                    class="chip"
+                    data-filter="Necklaces"
+                    aria-pressed="false"
+                >
+                    Necklaces
+                </button>
+
+                <button
+                    class="chip"
+                    data-filter="Earrings"
+                    aria-pressed="false"
+                >
+                    Earrings
+                </button>
+
+                <button
+                    class="chip"
+                    data-filter="Bracelets"
+                    aria-pressed="false"
+                >
+                    Bracelets
+                </button>
+            </div>
+
+            <div class="grid" id="products" aria-live="polite">
+
+                <article class="card" data-cat="Rings">
+                    <img
+                        src="images/ring.svg"
+                        alt="Silver ring with a pink flower-shaped gemstone"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Foxglove Ring</h3>
+                        <p>Recycled silver, pink glass bloom</p>
+                        <p class="price">$129 AUD</p>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="Necklaces">
+                    <img
+                        src="images/necklace.svg"
+                        alt="Gold chain necklace with a green willow leaf pendant"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Willow Leaf Necklace</h3>
+                        <p>Gold-filled chain, enamel leaf</p>
+                        <p class="price">$109 AUD</p>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="Earrings">
+                    <img
+                        src="images/earrings.svg"
+                        alt="Pair of daisy earrings with yellow centres"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Daisy Chain Earrings</h3>
+                        <p>Recycled silver, yellow enamel</p>
+                        <p class="price">$79 AUD</p>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="Necklaces">
+                    <img
+                        src="images/pendant.svg"
+                        alt="Small gold wren bird pendant on a chain"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Little Wren Pendant</h3>
+                        <p>Recycled gold, hand-engraved bird</p>
+                        <p class="price">$149 AUD</p>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="Bracelets">
+                    <img
+                        src="images/bracelet.svg"
+                        alt="Gold bracelet with four-leaf clover charms"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Clover Bracelet</h3>
+                        <p>Gold-filled, four tiny clovers</p>
+                        <p class="price">$99 AUD</p>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="Earrings">
+                    <img
+                        src="images/studs.svg"
+                        alt="Pair of mushroom stud earrings in pink and cream"
+                        width="400"
+                        height="400"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h3>Toadstool Studs</h3>
+                        <p>Sterling silver, pink enamel caps</p>
+                        <p class="price">$59 AUD</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="note">
+                This is a prototype: checkout is not connected, and products use sample content.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+
+        <div>
+            <p class="brand-foot">Willow &amp; Wren Jewellery</p>
+
+            <p>
+                Handmade garden-inspired jewellery.
+                Free shipping across Australia.
+            </p>
+        </div>
+
+        <nav aria-label="Footer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="shop.html" aria-current="page">Shop</a>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <p>
+                <a href="mailto:suruchi8.st@gmail.com">
+                    suruchi8.st@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <a href="https://instagram.com">Instagram</a> ·
+                <a href="https://facebook.com">Facebook</a> ·
+                <a href="https://pinterest.com">Pinterest</a>
+            </p>
+
+            <p class="small">
+                &copy; 2026 Willow &amp; Wren. Student project for ICT726.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

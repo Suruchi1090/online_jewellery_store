@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact | Willow &amp; Wren Jewellery</title>
+
+    <meta
+        name="description"
+        content="Contact Willow &amp; Wren Jewellery."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Young+Serif&amp;display=swap"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="">
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a
+            class="brand"
+            href="index.html"
+            aria-label="Willow and Wren Jewellery, home"
+        >
+            <img
+                src="images/logo.svg"
+                alt=""
+                width="40"
+                height="40"
+            >
+            <span>Willow &amp; Wren</span>
+        </a>
+
+        <button
+            class="menu-btn"
+            aria-expanded="false"
+            aria-controls="nav"
+        >
+            Menu
+        </button>
+
+        <nav id="nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li>
+                    <a href="contact.html" aria-current="page">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="wrap narrow">
+            <h1>Contact us</h1>
+
+            <p class="lead">
+                Questions about sizing, orders or repairs?
+                Send a message and we will reply within one business day.
+            </p>
+
+            <p>
+                Email
+                <a href="mailto:suruchi8.st@gmail.com">
+                    suruchi8.st@gmail.com
+                </a>
+                or message us on
+                <a href="https://instagram.com">Instagram</a>
+                or
+                <a href="https://facebook.com">Facebook</a>.
+            </p>
+
+            <form id="contact-form" novalidate>
+                <div
+                    id="form-status"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+                <label for="name">Full name</label>
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    minlength="2"
+                    autocomplete="name"
+                >
+                <span class="err" id="name-err"></span>
+
+                <label for="email">Email address</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                >
+                <span class="err" id="email-err"></span>
+
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option>Order help</option>
+                    <option>Ring sizing</option>
+                    <option>Repairs</option>
+                    <option>Other</option>
+                </select>
+                <span class="err" id="topic-err"></span>
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    minlength="10"
+                ></textarea>
+                <span class="err" id="message-err"></span>
+
+                <button class="btn" type="submit">
+                    Send message
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <p class="brand-foot">Willow &amp; Wren Jewellery</p>
+
+            <p>
+                Handmade garden-inspired jewellery.
+                Free shipping across Australia.
+            </p>
+        </div>
+
+        <nav aria-label="Footer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li>
+                    <a href="contact.html" aria-current="page">Contact</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div>
+            <p>
+                <a href="mailto:suruchi8.st@gmail.com">
+                    suruchi8.st@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <a href="https://instagram.com">Instagram</a> ·
+                <a href="https://facebook.com">Facebook</a> ·
+                <a href="https://pinterest.com">Pinterest</a>
+            </p>
+
+            <p class="small">
+                &copy; 2026 Willow &amp; Wren. Student project for ICT726.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
